@@ -18,15 +18,17 @@ Linux mint 使用環境調整
 	安裝工具包
 
 五、安裝LAMP
-	安裝懶人包 #sudo apt-get install tasksel
-	快速安裝 #sudo tasksel install lamp-server
-	加裝mysql-cli #sudo apt-get install mysql-client
-	加裝php-curl #sudo apt-get install php5-curl
-	重新啟用 #sudo /etc/init.d/apache2 restart
-啟用rewrite #sudo a2enmod rewrite
-修改rewrite規則 #sudo gedit /etc/apache2/apache2.conf
-P.S. Mysql安裝後需新增最高權限使用者和最低權限使用者，並刪除root。
-ex asap/Vt6H2JRmVBJaZx4x(限test資料庫)
+<ol>
+<li>安裝懶人包 #sudo apt-get install tasksel</li>
+<li>快速安裝 #sudo tasksel install lamp-server</li>
+<li>加裝mysql-cli #sudo apt-get install mysql-client</li>
+<li>加裝php-curl #sudo apt-get install php5-curl</li>
+<li>重新啟用 #sudo /etc/init.d/apache2 restart</li>
+<li>啟用rewrite #sudo a2enmod rewrite</li>
+<li>修改rewrite規則 #sudo gedit /etc/apache2/apache2.conf<br>
+P.S. Mysql安裝後需新增最高權限使用者和最低權限使用者，並刪除root。<br>
+ex asap/Vt6H2JRmVBJaZx4x(限test資料庫)</li>
+</ol>
 
 六、安裝git
 	安裝 #sudo apt-get install git
