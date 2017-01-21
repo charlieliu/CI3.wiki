@@ -1,5 +1,3 @@
-### Linux mint 使用環境調整
-
 一、指令
 * 更新 #sudo apt-get update
 * 升級 #sudo apt-get upgrade
