@@ -88,7 +88,7 @@ xdebug.remote_log=”/var/log/xdebug/xdebug.log”</li>
 * 掃描網路 #sudo apt-get install nmap wireshark aircrack-ng
 * 追蹤路徑 #sudo apt-get install traceroute
 
-十二、compaser
+十二、compaser-Laravel
 <ol>
 <li>下載並執行 Installer #sudo curl -s https://getcomposer.org/installer | sudo php</li>
 <li>變更檔案權限<br>
