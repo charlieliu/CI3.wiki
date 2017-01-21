@@ -100,8 +100,10 @@ xdebug.remote_log=”/var/log/xdebug/xdebug.log”</li>
 <li>使用<br>
 Composer 會在專案資料夾下搜尋一個叫做「composer.json」的檔案並依該檔案的設定來下載和安裝程式庫，所以，請參考這裡的說明來設定 composer.json 檔，然後，到專案資料夾下執行下面的指令，這樣，Composer 就會開始下載和安裝了哩 !<br>
 #composer.phar install</li>
-<li>修改composer.json符合個人需求<br>
-需求除了原生CI3的MVC架構 將邏輯的部份獨立拉出來<br>
+<li>
+修改composer.json符合個人需求<br>
+需求除了原生CI3的MVC架構<br>
+將邏輯的部份獨立拉出來<br>
 psr-4<br>
 modes->repository<br>
 views->presenter<br>
@@ -137,48 +139,12 @@ tightenco/collect<br>
     }
 }
 </code>
-#cd CI3
-#composer.phar update</li>
+<ul>
+<li>切換 #cd CI3</li>
+<li>更新 #composer.phar update</li>
+</ul>
+</li>
 </ol>
 
-十四、upgrade php 5.5.9 to php 7.0
-(1) install php 7
-#sudo add-apt-repository ppa:ondrej/php
-#sudo apt-get update
-#sudo apt-get upgrade
-#sudo apt-get install php7.0
-#sudo apt-cache search php7-*
-#sudo apt-get install libapache2-mod-php7.0 php7.0-mysql php7.0-curl php7.0-json
-
-(2) http://askubuntu.com/questions/760907/upgrade-to-16-04-php7-not-working-in-browser
-#cd /etc/apache2/mods-enabled
-#ls -la
-
-(2.1)  this is the proper way of disabling modules
-#sudo a2dismod php5
-#sudo a2enmod php
-
-(2.2)  run this only if the above command didn't remove the php5 sym-links
-#sudo rm php5.load
-#sudo rm php5.conf
-
-(2.3) this is the proper way of enabling modules
-#sudo a2enmod php7.0
-
-(2.4) run this only if the above command didn't create the php7.0 sym-links
-#sudo ln -s php7.0.conf ../mods-available/php7.0.conf
-#sudo ln -s php7.0.load ../mods-available/php7.0.load
-
-(3) restart
-#sudo service apache2 restart
-
-十五、mcrypt
-(1) install
-	#sudo apt-get install php-mcrypt
-(2) edit php.ini
-#sudo gedit /etc/php/7.0/apache2/php.ini
-	extension=mcrypt.so
-(3) restart
-#sudo service apache2 restart
 
 
