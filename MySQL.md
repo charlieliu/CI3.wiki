@@ -1,9 +1,4 @@
-
-
-* SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
-* SET time_zone = "+00:00";
-
-* 資料庫： `test` =
+#  資料庫： `test` 
 * 資料表結構 `ci_sessions`
 <pre>
 CREATE TABLE IF NOT EXISTS `ci_sessions` (
@@ -84,7 +79,7 @@ CREATE TABLE IF NOT EXISTS `xhprof_log` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_bin;
 </pre>
 
-* 已匯出資料表的索引
+# 已匯出資料表的索引
 * 資料表索引 `ci_sessions`
 <pre>
 ALTER TABLE `ci_sessions`
