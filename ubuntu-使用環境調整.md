@@ -144,5 +144,5 @@ tightenco/collect<br>
 </li>
 </ol>
 
-
-
+其他參考資料
+<li>https://blog.johnsonlu.org/install-apache%E3%80%81php-on-ubuntu/</li>
